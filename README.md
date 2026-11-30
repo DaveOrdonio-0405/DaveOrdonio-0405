@@ -8,7 +8,7 @@ I build custom software around how a business actually works, end to end: planni
 - 🏢 Former Head of IT for a group of real estate, construction, resort and solar companies (15+ business sites), now an independent IT consultant.
 - 🧰 Comfortable across the stack: Node.js / Express APIs, Vue and React front ends, PHP / Laravel / WordPress, MongoDB / PostgreSQL / MySQL, AWS / Docker / Linux.
 - 🧪 I use AI coding tools daily and I'm upfront about it — useful for speed, but I still read every line before it ships.
-- 📈 Ranked **#5 developer in the Philippines, top 1% worldwide** on CodersRank (Oct 2026), based on real commit history across 30 projects.
+- 📈 Ranked **#7 developer in the Philippines, top 1% worldwide** on CodersRank (Nov 2026), based on real commit history across 30 projects.
 - 💼 I take on work through Upwork — see **[my profile](https://www.upwork.com/freelancers/~0113d8a103954f5261)** for current availability.
 
 ## 💻 Tech Stack
@@ -37,4 +37,4 @@ I build custom software around how a business actually works, end to end: planni
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=DaveOrdonio-0405&theme=radical&hide_border=false&layout=compact)
 
 ## 🏆 Recognition
-- **#5 developer in the Philippines, top 1% worldwide** — CodersRank, October 2026 (~5,000 commits across 30 projects: Node.js, Vue, PHP, JavaScript)
+- **#7 developer in the Philippines, top 1% worldwide** — CodersRank, November 2026 (~5,000 commits across 30 projects: Node.js, Vue, PHP, JavaScript)
