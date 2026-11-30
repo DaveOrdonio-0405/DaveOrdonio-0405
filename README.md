@@ -1,17 +1,17 @@
-<h1 align="center">Hi 👋, I'm Dave Ordonio</h1>
+<h1 align="center">Hi, I'm Dave Ordonio</h1>
 <h3 align="center">Full-Stack Developer & DevOps · Node.js, Vue, React, AWS, WordPress · Philippines</h3>
 
-## 💫 About Me
+## About Me
 I build custom software around how a business actually works, end to end: planning, development, testing, deployment and support.
 
-- 🔭 Lead developer for a food-ordering platform serving a restaurant chain with 100+ branches: customer web + mobile app, admin dashboard, kitchen display and rider app, hosted on AWS with auto-scaling and rolling releases — **2.3M+ requests handled, 99% answered in under 0.16s**.
-- 🏢 Former Head of IT for a group of real estate, construction, resort and solar companies (15+ business sites), now an independent IT consultant.
-- 🧰 Comfortable across the stack: Node.js / Express APIs, Vue and React front ends, PHP / Laravel / WordPress, MongoDB / PostgreSQL / MySQL, AWS / Docker / Linux.
-- 🧪 I use AI coding tools daily and I'm upfront about it — useful for speed, but I still read every line before it ships.
-- 📈 Ranked **#7 developer in the Philippines, top 1% worldwide** on CodersRank (Nov 2026), based on real commit history across 30 projects.
-- 💼 I take on work through Upwork — see **[my profile](https://www.upwork.com/freelancers/~0113d8a103954f5261)** for current availability.
+- Lead developer for a food-ordering platform serving a restaurant chain with 100+ branches: customer web + mobile app, admin dashboard, kitchen display and rider app, hosted on AWS with auto-scaling and rolling releases. **2.3M+ requests handled, 99% answered in under 0.16s.**
+- Former Head of IT for a group of real estate, construction, resort and solar companies (15+ business sites), now an independent IT consultant.
+- Comfortable across the stack: Node.js / Express APIs, Vue and React front ends, PHP / Laravel / WordPress, MongoDB / PostgreSQL / MySQL, AWS / Docker / Linux.
+- I use AI coding tools daily and I'm upfront about it: useful for speed, but I still read every line before it ships.
+- Ranked **#7 developer in the Philippines, top 1% worldwide** on CodersRank (Nov 2026), based on real commit history across 30 projects.
+- I take on work through Upwork, see **[my profile](https://www.upwork.com/freelancers/~0113d8a103954f5261)** for current availability.
 
-## 💻 Tech Stack
+## Tech Stack
 ![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white)
 ![Express](https://img.shields.io/badge/express.js-%23404d59.svg?style=flat&logo=express&logoColor=%2361DAFB)
 ![Vue.js](https://img.shields.io/badge/vuejs-%2335495e.svg?style=flat&logo=vuedotjs&logoColor=%234FC08D)
@@ -31,10 +31,10 @@ I build custom software around how a business actually works, end to end: planni
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white)
 
-## 📊 GitHub Stats
-Most of my real commit history lives in private client/employer repos, so public PR/issue counts don't reflect it — my contribution graph (below) does, since private activity is included there.
+## GitHub Stats
+Most of my real commit history lives in private client and employer repos, so public PR and issue counts don't reflect it. My contribution graph below does, since private activity is included there.
 
 ![](https://streak-stats.demolab.com/?user=DaveOrdonio-0405&theme=radical&hide_border=false)
 
-## 🏆 Recognition
-- **#7 developer in the Philippines, top 1% worldwide** — CodersRank, November 2026 (~5,000 commits across 30 projects: Node.js, Vue, PHP, JavaScript)
+## Recognition
+- **#7 developer in the Philippines, top 1% worldwide**, CodersRank, November 2026 (about 5,000 commits across 30 projects: Node.js, Vue, PHP, JavaScript)
