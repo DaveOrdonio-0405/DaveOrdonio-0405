@@ -12,6 +12,7 @@ I build custom software around how a business actually works, end to end: planni
 - I take on work through Upwork, see **[my profile](https://www.upwork.com/freelancers/~0113d8a103954f5261)** for current availability, or email me at **daveordonio92@gmail.com**.
 
 ## Socials
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daveordonio/)
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://www.facebook.com/dave.ordonio.2026)
 [![Telegram](https://img.shields.io/badge/Telegram-%2326A5E4.svg?logo=telegram&logoColor=white)](https://t.me/dave0405)
 
