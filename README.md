@@ -11,6 +11,9 @@ I build custom software around how a business actually works, end to end: planni
 - Ranked **#7 developer in the Philippines, top 1% worldwide** on CodersRank (Nov 2026), based on real commit history across 30 projects.
 - I take on work through Upwork, see **[my profile](https://www.upwork.com/freelancers/~0113d8a103954f5261)** for current availability, or email me at **daveordonio92@gmail.com**.
 
+## Socials
+[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://www.facebook.com/dave.ordonio.2026)
+
 ## What I Can Do
 - Custom software built on your business rules: ordering, POS, booking, dashboards, internal tools.
 - Web apps and APIs: Node.js, Express, PHP, Laravel, MongoDB, PostgreSQL, MySQL.
