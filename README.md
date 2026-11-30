@@ -32,9 +32,9 @@ I build custom software around how a business actually works, end to end: planni
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white)
 
 ## 📊 GitHub Stats
-![](https://github-readme-stats.vercel.app/api?username=DaveOrdonio-0405&show_icons=true&theme=radical&hide_border=false&count_private=true)
+Most of my real commit history lives in private client/employer repos, so public PR/issue counts don't reflect it — my contribution graph (below) does, since private activity is included there.
+
 ![](https://streak-stats.demolab.com/?user=DaveOrdonio-0405&theme=radical&hide_border=false)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=DaveOrdonio-0405&theme=radical&hide_border=false&layout=compact)
 
 ## 🏆 Recognition
 - **#7 developer in the Philippines, top 1% worldwide** — CodersRank, November 2026 (~5,000 commits across 30 projects: Node.js, Vue, PHP, JavaScript)
