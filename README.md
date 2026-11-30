@@ -18,6 +18,7 @@ I build custom software around how a business actually works, end to end: planni
 - WordPress: setup, custom themes and plugins, speed and security fixes, migrations.
 - Integrations: payment gateways, e-mail, push notifications, maps, Google Sheets and Drive, third party APIs.
 - DevOps: AWS, Docker, Linux servers, CI/CD, monitoring, backups.
+- Server and domain administration: Linux server setup and hardening, Nginx, domains, DNS, Cloudflare, SSL certificates, hosting panels.
 - Fixing and improving existing systems: bugs, speed, security updates, production troubleshooting.
 - Data work: web scraping, data cleaning, Excel and Google Sheets automation.
 
@@ -46,7 +47,12 @@ I communicate in writing with clear, regular updates, and I say plainly when som
 ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazon-aws&logoColor=white)
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=flat&logo=nginx&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=Cloudflare&logoColor=white)
+![DNS](https://img.shields.io/badge/DNS-003A6C?style=flat)
 ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=flat&logo=githubactions&logoColor=white)
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white)
+![Bash](https://img.shields.io/badge/bash_script-%23121011.svg?style=flat&logo=gnu-bash&logoColor=white)
 ![Ionic](https://img.shields.io/badge/Ionic-3880FF?style=flat&logo=ionic&logoColor=white)
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white)
