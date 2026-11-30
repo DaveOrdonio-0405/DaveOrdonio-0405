@@ -9,7 +9,7 @@ I build custom software around how a business actually works, end to end: planni
 - Comfortable across the stack: Node.js / Express APIs, Vue and React front ends, PHP / Laravel / WordPress, MongoDB / PostgreSQL / MySQL, AWS / Docker / Linux.
 - I use AI coding tools daily and I'm upfront about it: useful for speed, but I still read every line before it ships.
 - Ranked **#7 developer in the Philippines, top 1% worldwide** on CodersRank (Nov 2026), based on real commit history across 30 projects.
-- I take on work through Upwork, see **[my profile](https://www.upwork.com/freelancers/~0113d8a103954f5261)** for current availability.
+- I take on work through Upwork, see **[my profile](https://www.upwork.com/freelancers/~0113d8a103954f5261)** for current availability, or email me at **daveordonio92@gmail.com**.
 
 ## What I Can Do
 - Custom software built on your business rules: ordering, POS, booking, dashboards, internal tools.
