@@ -13,6 +13,7 @@ I build custom software around how a business actually works, end to end: planni
 
 ## Socials
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://www.facebook.com/dave.ordonio.2026)
+[![Telegram](https://img.shields.io/badge/Telegram-%2326A5E4.svg?logo=telegram&logoColor=white)](https://t.me/dave0405)
 
 ## What I Can Do
 - Custom software built on your business rules: ordering, POS, booking, dashboards, internal tools.
