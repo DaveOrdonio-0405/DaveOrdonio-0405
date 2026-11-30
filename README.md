@@ -11,6 +11,26 @@ I build custom software around how a business actually works, end to end: planni
 - Ranked **#7 developer in the Philippines, top 1% worldwide** on CodersRank (Nov 2026), based on real commit history across 30 projects.
 - I take on work through Upwork, see **[my profile](https://www.upwork.com/freelancers/~0113d8a103954f5261)** for current availability.
 
+## What I Can Do
+- Custom software built on your business rules: ordering, POS, booking, dashboards, internal tools.
+- Web apps and APIs: Node.js, Express, PHP, Laravel, MongoDB, PostgreSQL, MySQL.
+- Front end and mobile: Vue, React, Ionic (Android and iOS).
+- WordPress: setup, custom themes and plugins, speed and security fixes, migrations.
+- Integrations: payment gateways, e-mail, push notifications, maps, Google Sheets and Drive, third party APIs.
+- DevOps: AWS, Docker, Linux servers, CI/CD, monitoring, backups.
+- Fixing and improving existing systems: bugs, speed, security updates, production troubleshooting.
+- Data work: web scraping, data cleaning, Excel and Google Sheets automation.
+
+## How I Work
+1. Understand the actual problem first, not just the ticket title. I ask before assuming.
+2. Plan the approach and flag anything risky or unclear before writing code.
+3. Build in small, reviewable steps rather than one large change.
+4. Test before calling anything done, including on mobile where it applies.
+5. Deploy carefully: backups first, staging before production where possible.
+6. Document what changed and why, so the client isn't dependent on me to understand their own system.
+
+I communicate in writing with clear, regular updates, and I say plainly when something will take longer or cost more than expected.
+
 ## Tech Stack
 ![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white)
 ![Express](https://img.shields.io/badge/express.js-%23404d59.svg?style=flat&logo=express&logoColor=%2361DAFB)
